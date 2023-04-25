@@ -1,0 +1,3 @@
+To create wearable devices, such as smartwatches, fitness trackers, or medical sensors, that can collect a wide range of health data, such as heart rate, blood pressure, blood glucose levels, respiratory rate, and sleep patterns. This data can be transmitted wirelessly to healthcare providers, who can then monitor the patient's health status in real-time.
+
+We have used arduino ESP32 microcontroller and linked it with various sensors to measure the body conditions and send data to thingspeak IOT platform, then process the data with the help of a python code and random forest classifier to transmit a consolidated report to a personalised application.
